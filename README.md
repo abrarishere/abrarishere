@@ -1,38 +1,24 @@
-<h1 align="center">Hey 👋What's Up?</h1>
-
-###
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="60" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="60" alt="express logo"  />
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:101820,50:123c3a,100:101820&text=abrarishere&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=45&stroke=36d6a0&strokeWidth=1" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=36D6A0&center=true&vCenter=true&width=500&lines=building+small+things;experimenting+with+code;making+software+I+actually+use" />
+
+<br/>
+
+[![Cheslyze](https://img.shields.io/badge/%E2%97%88-Cheslyze-101820?style=for-the-badge&labelColor=123c3a)](https://github.com/abrarishere/Cheslyze)
+[![PipSprout](https://img.shields.io/badge/%E2%97%88-Sky_Start-101820?style=for-the-badge&labelColor=123c3a)](https://github.com/abrarishere/pipsprout)
+[![Acode Motion Studio](https://img.shields.io/badge/%E2%97%88-PipSprout-101820?style=for-the-badge&labelColor=123c3a)](https://github.com/abrarishere/acodeAnimationPlugin)
+[![Quietly](https://img.shields.io/badge/%E2%97%88-Quietly-101820?style=for-the-badge&labelColor=123c3a)](https://github.com/abrarishere/quietly)
+[![Sky Start](https://img.shields.io/badge/%E2%97%88-Sky_Start-101820?style=for-the-badge&labelColor=123c3a)](https://github.com/abrarishere/sky-start)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,rust,html,css,lua,java&theme=dark" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/abrarishere/abrarishere/output/github-snake-dark.svg" width="100%" />
+
 </div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/abrarishere/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
- 
- 
