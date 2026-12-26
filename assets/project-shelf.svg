@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+  <title id="title">Selected projects by abrarishere</title>
+  <desc id="desc">A retro pixel-inspired project shelf showing seven public projects.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#202b32"/><stop offset="1" stop-color="#172128"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b4d7c2" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="388" rx="15" fill="url(#paper)" stroke="#668c7d" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="388" rx="15" fill="url(#dots)"/>
+  <path d="M1 52H999" stroke="#668c7d" opacity=".6"/>
+  <text x="28" y="33" fill="#d9e9dc" font-family="monospace" font-size="15" letter-spacing="3">THE WORKSHOP</text>
+  <text x="970" y="33" text-anchor="end" fill="#91b9a4" font-family="monospace" font-size="10" letter-spacing="2">SELECT A CARTRIDGE</text>
+
+  <g font-family="monospace">
+    <!-- row 1 -->
+    <g transform="translate(24 72)">
+      <rect width="300" height="126" rx="8" fill="#263a37" stroke="#8bc9a5"/>
+      <g transform="translate(18 19)">
+        <path d="M22 52C10 39 15 22 29 20c8-1 13 5 13 13-2 10-10 16-20 19z" fill="#d98c63"/>
+        <path d="M28 21C25 8 36 3 45 9c-1 10-8 15-17 12zM25 24C12 10 3 18 9 31c6 4 12 2 16-7z" fill="#91c58b"/>
+        <circle cx="25" cy="35" r="2" fill="#1b2425"/><circle cx="34" cy="35" r="2" fill="#1b2425"/>
+      </g>
+      <text x="82" y="43" fill="#edf4e8" font-size="16">PipSprout</text>
+      <text x="82" y="65" fill="#a8c9b4" font-size="10">OFFLINE LEARNING</text>
+      <text x="18" y="105" fill="#8dc8a4" font-size="9">01  /  TAURI</text>
+    </g>
+    <g transform="translate(350 72)">
+      <rect width="300" height="126" rx="8" fill="#29343d" stroke="#9cb6c4"/>
+      <g transform="translate(19 23)" fill="none" stroke="#b8d0d2" stroke-width="3">
+        <path d="M9 15Q9 3 22 3h12q13 0 13 12v25q0 10-10 10H19Q9 50 9 40z"/>
+        <path d="M16 19h24M16 27h24M16 35h15"/>
+      </g>
+      <text x="82" y="43" fill="#edf4e8" font-size="16">Quietly</text>
+      <text x="82" y="65" fill="#b5cbd0" font-size="10">EPUB + AUDIOBOOK</text>
+      <text x="18" y="105" fill="#a8c4d0" font-size="9">02  /  OFFLINE READER</text>
+    </g>
+    <g transform="translate(676 72)">
+      <rect width="300" height="126" rx="8" fill="#39332d" stroke="#d0b17a"/>
+      <g transform="translate(22 18)" fill="#d8bc83">
+        <path d="M25 3h16v13H25zM11 16h16v13H11zM39 16h16v13H39zM25 29h16v13H25zM11 42h16v13H11zM39 42h16v13H39z"/>
+        <path d="M29 6h8v7h-8zM15 19h8v7h-8zM43 19h8v7h-8z" fill="#39332d"/>
+      </g>
+      <text x="92" y="43" fill="#f1eadc" font-size="16">Cheslyze</text>
+      <text x="92" y="65" fill="#d7c39e" font-size="10">DESKTOP CHESS</text>
+      <text x="18" y="105" fill="#d0b17a" font-size="9">03  /  TAURI + RUST</text>
+    </g>
+    <!-- row 2 -->
+    <g transform="translate(24 218)">
+      <rect width="300" height="126" rx="8" fill="#263542" stroke="#8cb9d0"/>
+      <g transform="translate(20 24)" fill="none" stroke="#a9d2e2" stroke-width="3">
+        <circle cx="28" cy="24" r="18"/>
+        <path d="M28 9v16l11 7M5 24h7M44 24h7"/>
+      </g>
+      <text x="82" y="43" fill="#edf4e8" font-size="16">Sky Start</text>
+      <text x="82" y="65" fill="#b4cedb" font-size="10">NEW TAB / DASHBOARD</text>
+      <text x="18" y="105" fill="#8cb9d0" font-size="9">04  /  BROWSER</text>
+    </g>
+    <g transform="translate(350 218)">
+      <rect width="300" height="126" rx="8" fill="#34313d" stroke="#b7a1cf"/>
+      <g transform="translate(18 23)" fill="none" stroke="#c8b5df" stroke-width="3">
+        <rect x="3" y="4" width="53" height="38" rx="4"/>
+        <path d="M10 15h6m7 0h6m7 0h6M10 25h6m7 0h6m7 0h6M17 35h24"/>
+      </g>
+      <text x="88" y="43" fill="#f0eaf4" font-size="16">CodeBoard</text>
+      <text x="88" y="65" fill="#c7b8d5" font-size="10">ANDROID KEYBOARD</text>
+      <text x="18" y="105" fill="#b7a1cf" font-size="9">05  /  JAVA</text>
+    </g>
+    <g transform="translate(676 218)">
+      <rect width="300" height="126" rx="8" fill="#39342d" stroke="#d2bd8b"/>
+      <g transform="translate(21 22)" fill="none" stroke="#d7c392" stroke-width="3">
+        <rect x="2" y="4" width="54" height="43" rx="4"/>
+        <path d="M10 16l8 7-8 7M25 31h19"/>
+      </g>
+      <text x="92" y="40" fill="#f1eadc" font-size="14">Acode Animation</text>
+      <text x="92" y="57" fill="#f1eadc" font-size="14">Plugin</text>
+      <text x="92" y="76" fill="#d7cba9" font-size="9">EDITOR TOOL</text>
+      <text x="18" y="105" fill="#d2bd8b" font-size="9">06  /  JAVASCRIPT</text>
+    </g>
+  </g>
+  <text x="500" y="372" text-anchor="middle" fill="#91aa9c" font-family="monospace" font-size="10" letter-spacing="2">BONUS ITEM: DOTFILES — MY DEV SETUP</text>
+</svg>
