@@ -1,5 +1,5 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
 <defs>
  <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#503723"/><stop offset=".55" stop-color="#382719"/><stop offset="1" stop-color="#241910"/></linearGradient>
  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f0e6d0"/><stop offset="1" stop-color="#d9c8a6"/></linearGradient>
@@ -7,26 +7,28 @@
  <pattern id="speckle" width="37" height="31" patternUnits="userSpaceOnUse"><circle cx="5" cy="8" r="1" fill="#6f573a" opacity=".2"/><circle cx="25" cy="21" r=".8" fill="#6f573a" opacity=".2"/></pattern>
  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
  <style>
- .heading {font-family:Georgia,serif;font-weight:bold;fill:#342b20}
- .label {font-family:'Courier New',monospace;font-size:12px;letter-spacing:1.5px;fill:#6b5a40}
+  .card { cursor:pointer; }
+  .card:hover .card-bg { fill:#f4ead6; stroke:#68734d; stroke-width:4; }
+  .card:hover .card-title { fill:#68734d; }
+  .card-title { font-family:Georgia,serif; font-weight:bold; fill:#342b20; }
+  .card-label { font-family:'Courier New',monospace; font-size:11px; letter-spacing:1.2px; fill:#6b5a40; }
  </style>
 </defs>
 
-<rect width="1200" height="920" fill="url(#wood)"/>
-<rect width="1200" height="920" fill="url(#grain)"/>
-<path d="M0 45H1200M0 460H1200M0 875H1200" stroke="#a77b4f" stroke-opacity=".23" stroke-width="2"/>
+<rect width="1200" height="900" fill="url(#wood)"/>
+<rect width="1200" height="900" fill="url(#grain)"/>
+<path d="M0 45H1200M0 450H1200M0 855H1200" stroke="#a77b4f" stroke-opacity=".23" stroke-width="2"/>
 
-<rect x="32" y="25" width="1136" height="870" rx="5" fill="#100c08" opacity=".32" filter="url(#shadow)"/>
-<rect x="38" y="22" width="1124" height="870" rx="4" fill="url(#paper)" stroke="#8b704b" stroke-width="4"/>
-<rect x="52" y="36" width="1096" height="842" fill="url(#speckle)" stroke="#a48a62" stroke-width="1.5"/>
+<rect x="34" y="26" width="1132" height="848" rx="5" fill="#100c08" opacity=".32" filter="url(#shadow)"/>
+<rect x="38" y="22" width="1124" height="848" rx="4" fill="url(#paper)" stroke="#8b704b" stroke-width="4"/>
+<rect x="52" y="36" width="1096" height="820" fill="url(#speckle)" stroke="#a48a62" stroke-width="1.5"/>
 
-<text x="86" y="91" font-family="Courier New,monospace" font-size="16" letter-spacing="4" fill="#6b573b">ABRAR'S WORKBENCH</text>
+<text x="86" y="91" font-family="Courier New,monospace" font-size="15" letter-spacing="4" fill="#6b573b">ABRAR'S WORKBENCH</text>
 <path d="M86 112H1114" stroke="#9c835e" stroke-width="1.5"/>
 
 <text x="82" y="245" font-family="Georgia,serif" font-size="112" font-weight="bold" letter-spacing="-3" fill="#30291f">abrarishere</text>
 <path d="M88 270H510" stroke="#68734d" stroke-width="5"/>
 
-<!-- Botanical engraving -->
 <g transform="translate(930 125)" fill="none" stroke="#596545" stroke-width="3" stroke-linecap="round">
  <path d="M48 205C65 155 73 91 53 12"/>
  <path d="M59 164C105 148 121 111 106 78C75 88 58 119 59 164Z" fill="#78805a" fill-opacity=".34"/>
@@ -39,71 +41,99 @@
 <text x="86" y="390" font-family="Georgia,serif" font-size="43" fill="#423626">Projects</text>
 <text x="1114" y="386" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="3" fill="#766344">01 — 07</text>
 
-<!-- Project 01 -->
-<g transform="translate(86 430)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">01</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="29">PipSprout</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- PipSprout -->
+<a href="https://github.com/abrarishere/pipsprout" target="_blank">
+ <g class="card" transform="translate(86 430)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">01</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="29">PipSprout</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">KIDS LEARNING APP</text>
+ </g>
+</a>
 
-<!-- Project 02 -->
-<g transform="translate(356 430)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">02</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="31">Quietly</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- Quietly -->
+<a href="https://github.com/abrarishere/quietly" target="_blank">
+ <g class="card" transform="translate(356 430)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">02</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="31">Quietly</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">EPUB READER</text>
+ </g>
+</a>
 
-<!-- Project 03 -->
-<g transform="translate(626 430)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">03</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="31">Cheslyze</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- Cheslyze -->
+<a href="https://github.com/abrarishere/Cheslyze" target="_blank">
+ <g class="card" transform="translate(626 430)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">03</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="31">Cheslyze</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">CHESS</text>
+ </g>
+</a>
 
-<!-- Project 04 -->
-<g transform="translate(896 430)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">04</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="31">Sky Start</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- Sky Start -->
+<a href="https://github.com/abrarishere/sky-start" target="_blank">
+ <g class="card" transform="translate(896 430)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">04</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="31">Sky Start</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">NEW TAB</text>
+ </g>
+</a>
 
-<!-- Project 05 -->
-<g transform="translate(221 640)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">05</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="29">CodeBoard</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- CodeBoard -->
+<a href="https://github.com/abrarishere/codeboard" target="_blank">
+ <g class="card" transform="translate(221 640)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">05</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="29">CodeBoard</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">ANDROID KEYBOARD</text>
+ </g>
+</a>
 
-<!-- Project 06 -->
-<g transform="translate(491 640)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">06</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="21">Acode Animation</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- Acode Animation -->
+<a href="https://github.com/abrarishere/acodeAnimationPlugin" target="_blank">
+ <g class="card" transform="translate(491 640)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">06</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="21">Acode Animation</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">EDITOR PLUGIN</text>
+ </g>
+</a>
 
-<!-- Project 07 -->
-<g transform="translate(761 640)">
- <rect width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
- <rect width="244" height="174" fill="url(#speckle)"/>
- <text x="20" y="34" class="label">07</text><path d="M20 48H224" stroke="#a99878"/>
- <text x="20" y="103" class="heading" font-size="31">Dotfiles</text>
- <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
-</g>
+<!-- Dotfiles -->
+<a href="https://github.com/abrarishere/dotfiles" target="_blank">
+ <g class="card" transform="translate(761 640)">
+  <rect class="card-bg" width="244" height="174" rx="3" fill="#e8dcc2" stroke="#9e8965" stroke-width="2.5"/>
+  <rect width="244" height="174" fill="url(#speckle)" pointer-events="none"/>
+  <text x="20" y="34" font-family="Courier New,monospace" font-size="13" letter-spacing="2" fill="#7b6848">07</text>
+  <path d="M20 48H224" stroke="#a99878"/>
+  <text class="card-title" x="20" y="103" font-size="31">Dotfiles</text>
+  <path d="M20 128H84" stroke="#6d7651" stroke-width="4"/>
+  <text class="card-label" x="20" y="154">CONFIGURATION</text>
+ </g>
+</a>
 
 <g fill="#98794b">
  <circle cx="66" cy="50" r="4"/><circle cx="1134" cy="50" r="4"/>
- <circle cx="66" cy="864" r="4"/><circle cx="1134" cy="864" r="4"/>
+ <circle cx="66" cy="842" r="4"/><circle cx="1134" cy="842" r="4"/>
 </g>
 </svg>
