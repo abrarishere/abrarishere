@@ -1,0 +1,156 @@
+
+name: Update Profile Stats
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate stats SVG
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          from datetime import datetime, timezone
+
+          token = os.environ["GH_TOKEN"]
+          now = datetime.now(timezone.utc)
+          year_start = datetime(now.year, 1, 1, tzinfo=timezone.utc)
+
+          query = """
+          query($login: String!, $from: DateTime!, $to: DateTime!) {
+            user(login: $login) {
+              followers { totalCount }
+              repositories(
+                first: 100,
+                ownerAffiliations: OWNER,
+                privacy: PUBLIC,
+                isFork: false
+              ) {
+                totalCount
+                nodes { stargazerCount }
+              }
+              contributionsCollection(from: $from, to: $to) {
+                totalCommitContributions
+                totalPullRequestContributions
+                totalIssueContributions
+              }
+            }
+          }
+          """
+
+          payload = {
+              "query": query,
+              "variables": {
+                  "login": "abrarishere",
+                  "from": year_start.isoformat(),
+                  "to": now.isoformat()
+              }
+          }
+
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps(payload).encode(),
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "abrarishere-profile-stats"
+              }
+          )
+
+          with urllib.request.urlopen(request) as response:
+              result = json.load(response)
+
+          if "errors" in result:
+              raise RuntimeError(result["errors"])
+
+          user = result["data"]["user"]
+          repos = user["repositories"]
+          contributions = user["contributionsCollection"]
+
+          stats = [
+              ("PUBLIC REPOS", repos["totalCount"]),
+              ("STARS", sum(r["stargazerCount"] for r in repos["nodes"])),
+              ("FOLLOWERS", user["followers"]["totalCount"]),
+              ("COMMITS", contributions["totalCommitContributions"]),
+              ("PULL REQUESTS", contributions["totalPullRequestContributions"]),
+              ("ISSUES", contributions["totalIssueContributions"]),
+          ]
+
+          # Matching parchment and walnut palette.
+          cards = []
+          positions = [70, 425, 780]
+          for row, (label, value) in enumerate(stats):
+              x = positions[row % 3]
+              y = 86 if row < 3 else 205
+              cards.append(f"""
+              <g transform="translate({x} {y})">
+                <rect width="300" height="88" rx="3"
+                  fill="#e8dcc2" stroke="#9e8965" stroke-width="2"/>
+                <text x="18" y="27" font-family="Courier New,monospace"
+                  font-size="12" letter-spacing="2" fill="#6b5a40">{label}</text>
+                <text x="18" y="68" font-family="Georgia,serif"
+                  font-size="34" font-weight="bold" fill="#342b20">{value}</text>
+              </g>
+              """)
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
+            width="1200" height="330" viewBox="0 0 1200 330">
+            <defs>
+              <linearGradient id="wood" x2="0" y2="1">
+                <stop stop-color="#503723"/>
+                <stop offset="1" stop-color="#241910"/>
+              </linearGradient>
+              <linearGradient id="paper" x2="0" y2="1">
+                <stop stop-color="#f0e6d0"/>
+                <stop offset="1" stop-color="#d9c8a6"/>
+              </linearGradient>
+              <pattern id="grain" width="150" height="38"
+                patternUnits="userSpaceOnUse">
+                <path d="M0 8C35 0 75 18 150 6"
+                  fill="none" stroke="#b88b5a"
+                  stroke-opacity=".17" stroke-width="2"/>
+              </pattern>
+            </defs>
+            <rect width="1200" height="330" fill="url(#wood)"/>
+            <rect width="1200" height="330" fill="url(#grain)"/>
+            <rect x="28" y="18" width="1144" height="294" rx="4"
+              fill="url(#paper)" stroke="#8b704b" stroke-width="4"/>
+            <text x="70" y="56" font-family="Courier New,monospace"
+              font-size="14" letter-spacing="3" fill="#6b573b">
+              WORKBENCH RECORDS / {now.year}
+            </text>
+            <path d="M70 68H1130" stroke="#9c835e"/>
+            {''.join(cards)}
+          </svg>'''
+
+          os.makedirs("assets", exist_ok=True)
+          with open("assets/stats.svg", "w", encoding="utf-8") as file:
+              file.write(svg)
+
+          print("Generated assets/stats.svg")
+          PY
+
+      - name: Commit updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --cached --quiet || (
+            git commit -m "Update profile stats" &&
+            git push
+          )
