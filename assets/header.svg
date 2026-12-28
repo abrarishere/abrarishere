@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<pattern id="g" width="150" height="19" patternUnits="userSpaceOnUse"><path d="M0 6C40 0 80 15 150 6" fill="none" stroke="#b88b5a" stroke-opacity=".2" stroke-width="2"/></pattern>
+<rect width="820" height="300" rx="8" fill="#3d2a1b"/><rect width="820" height="300" rx="8" fill="url(#g)"/>
+<rect x="14" y="14" width="792" height="272" rx="4" fill="#eadfc4" stroke="#8b704b" stroke-width="3"/><circle cx="28" cy="28" r="4" fill="#97774a"/><circle cx="28" cy="272" r="4" fill="#97774a"/><circle cx="792" cy="28" r="4" fill="#97774a"/><circle cx="792" cy="272" r="4" fill="#97774a"/>
+<text x="48" y="62" font-family="Courier New,monospace" font-size="16" fill="#6b573b" letter-spacing="3">ABRAR&#x27;S WORKBENCH</text><path d="M48 80H772" stroke="#9c835e" stroke-width="1.5"/><text x="46" y="188" font-family="Georgia,serif" font-size="88" fill="#30291f" font-weight="bold">abrarishere</text><path d="M50 212H340" stroke="#68734d" stroke-width="5"/><text x="50" y="254" font-family="Georgia,serif" font-size="22" fill="#423626">Apps for desktop, Android and the browser</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="454" viewBox="0 0 480 454">
+<pattern id="g" width="150" height="19" patternUnits="userSpaceOnUse"><path d="M0 6C40 0 80 15 150 6" fill="none" stroke="#b88b5a" stroke-opacity=".2" stroke-width="2"/></pattern>
+<rect width="480" height="454" rx="8" fill="#3d2a1b"/><rect width="480" height="454" rx="8" fill="url(#g)"/>
+<rect x="14" y="14" width="452" height="426" rx="4" fill="#eadfc4" stroke="#8b704b" stroke-width="3"/><circle cx="28" cy="28" r="4" fill="#97774a"/><circle cx="28" cy="426" r="4" fill="#97774a"/><circle cx="452" cy="28" r="4" fill="#97774a"/><circle cx="452" cy="426" r="4" fill="#97774a"/>
+<text x="48" y="62" font-family="Courier New,monospace" font-size="16" fill="#6b573b" letter-spacing="3">WORKBENCH RECORDS / 2026</text><path d="M48 80H432" stroke="#9c835e" stroke-width="1.5"/>
+<g fill="#e2d5b6" stroke="#9e8965" stroke-width="2"><rect x="48" y="100" width="180" height="88" rx="3"/><rect x="252" y="100" width="180" height="88" rx="3"/><rect x="48" y="208" width="180" height="88" rx="3"/><rect x="252" y="208" width="180" height="88" rx="3"/><rect x="48" y="316" width="180" height="88" rx="3"/><rect x="252" y="316" width="180" height="88" rx="3"/></g>
+<g font-family="Courier New,monospace" font-size="14" fill="#6b573b" letter-spacing="1.5"><text x="64" y="128">PUBLIC REPOS</text><text x="268" y="128">STARS</text><text x="64" y="236">FOLLOWERS</text><text x="268" y="236">COMMITS</text><text x="64" y="344">PULL REQUESTS</text><text x="268" y="344">ISSUES</text></g>
+<g font-family="Georgia,serif" font-size="34" fill="#342b20" font-weight="bold"><text x="64" y="170">7</text><text x="268" y="170">3</text><text x="64" y="278">5</text><text x="268" y="278">13</text><text x="64" y="386">0</text><text x="268" y="386">0</text></g>
+</svg>

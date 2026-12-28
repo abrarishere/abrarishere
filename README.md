@@ -1,27 +1,24 @@
-
 <div align="center">
 
-<img src="assets/workbench.svg" width="100%" alt="Abrar's workbench" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
+  <img src="assets/header.svg" width="100%" alt="Abrar's workbench: apps for desktop, Android and the browser">
+</picture>
 
-<a href="https://github.com/abrarishere/pipsprout"><img src="https://img.shields.io/badge/PipSprout-68734d?style=for-the-badge&labelColor=493523" /></a>
-<a href="https://github.com/abrarishere/quietly"><img src="https://img.shields.io/badge/Quietly-68734d?style=for-the-badge&labelColor=493523" /></a>
-<a href="https://github.com/abrarishere/Cheslyze"><img src="https://img.shields.io/badge/Cheslyze-68734d?style=for-the-badge&labelColor=493523" /></a>
-<a href="https://github.com/abrarishere/sky-start"><img src="https://img.shields.io/badge/Sky%20Start-68734d?style=for-the-badge&labelColor=493523" /></a>
+<!-- PROJECTS:START -->
+<a href="https://github.com/abrarishere/pipsprout"><img src="assets/cards/pipsprout.svg" width="390" alt="PipSprout"></a>
+<a href="https://github.com/abrarishere/Cheslyze"><img src="assets/cards/Cheslyze.svg" width="390" alt="Cheslyze"></a>
+<a href="https://github.com/abrarishere/sky-start"><img src="assets/cards/sky-start.svg" width="390" alt="Sky Start"></a>
+<a href="https://github.com/abrarishere/codeboard"><img src="assets/cards/codeboard.svg" width="390" alt="CodeBoard"></a>
+<a href="https://github.com/abrarishere/acodeAnimationPlugin"><img src="assets/cards/acodeAnimationPlugin.svg" width="390" alt="Motion Studio"></a>
+<a href="https://github.com/abrarishere/dotfiles"><img src="assets/cards/dotfiles.svg" width="390" alt="Dotfiles"></a>
+<!-- PROJECTS:END -->
 
-<a href="https://github.com/abrarishere/codeboard"><img src="https://img.shields.io/badge/CodeBoard-68734d?style=for-the-badge&labelColor=493523" /></a>
-<a href="https://github.com/abrarishere/acodeAnimationPlugin"><img src="https://img.shields.io/badge/Acode%20Animation-68734d?style=for-the-badge&labelColor=493523" /></a>
-<a href="https://github.com/abrarishere/dotfiles"><img src="https://img.shields.io/badge/Dotfiles-68734d?style=for-the-badge&labelColor=493523" /></a>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-narrow.svg">
+  <img src="assets/stats.svg" width="100%" alt="GitHub statistics">
+</picture>
 
-
-<a href="https://github.com/abrarishere">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-493523?style=for-the-badge&logo=github&logoColor=e8dfc8&labelColor=68734d" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/abrarishere/">
-  <img src="https://img.shields.io/badge/LinkedIn-Find%20me%20here-493523?style=for-the-badge&logo=linkedin&logoColor=e8dfc8&labelColor=68734d" />
-</a>
-
-
-<img src="assets/stats.svg" width="100%" alt="GitHub statistics" />
+<a href="https://www.linkedin.com/in/abrarishere/"><img src="assets/linkedin.svg" width="390" alt="Find me on LinkedIn"></a>
 
 </div>
