@@ -12,6 +12,7 @@
 <a href="https://github.com/abrarishere/codeboard"><img src="assets/cards/codeboard.svg" width="390" alt="CodeBoard"></a>
 <a href="https://github.com/abrarishere/acodeAnimationPlugin"><img src="assets/cards/acodeAnimationPlugin.svg" width="390" alt="Motion Studio"></a>
 <a href="https://github.com/abrarishere/dotfiles"><img src="assets/cards/dotfiles.svg" width="390" alt="Dotfiles"></a>
+<a href="https://github.com/abrarishere/keyshift"><img src="assets/cards/keyshift.svg" width="390" alt="keyshift"></a>
 <!-- PROJECTS:END -->
 
 <picture>
