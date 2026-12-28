@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
-  <img src="assets/header.svg" width="100%" alt="Abrar's workbench: apps for desktop, Android and the browser">
+  <img src="assets/header.svg" width="100%" alt="Abrar's workbench: I usually build the stuff I need">
 </picture>
 
 <!-- PROJECTS:START -->

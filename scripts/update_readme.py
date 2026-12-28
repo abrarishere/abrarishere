@@ -77,7 +77,7 @@ def header(width, height, name_size):
     body = (text(48, 62, 16, "ABRAR'S WORKBENCH", extra='letter-spacing="3"') + rule(48, width - 48, 80)
             + text(46, mid + 38, name_size, USER, SERIF, "#30291f", 'font-weight="bold"')
             + rule(50, 340, mid + 62, "#68734d", 5)
-            + text(50, height - 46, 22, "Apps for desktop, Android and the browser", SERIF, "#423626"))
+            + text(50, height - 46, 22, "I usually build the stuff I need", SERIF, "#423626"))
     return board(width, height, body)
 
 
