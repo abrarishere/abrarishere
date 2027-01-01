@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="96" viewBox="0 0 390 96">
-<pattern id="g" width="150" height="19" patternUnits="userSpaceOnUse"><path d="M0 6C40 0 80 15 150 6" fill="none" stroke="#b88b5a" stroke-opacity=".2" stroke-width="2"/></pattern>
-<rect width="390" height="96" rx="8" fill="#3d2a1b"/><rect width="390" height="96" rx="8" fill="url(#g)"/>
-<rect x="14" y="14" width="362" height="68" rx="4" fill="#eadfc4" stroke="#8b704b" stroke-width="3"/><circle cx="28" cy="28" r="4" fill="#97774a"/><circle cx="28" cy="68" r="4" fill="#97774a"/><circle cx="362" cy="28" r="4" fill="#97774a"/><circle cx="362" cy="68" r="4" fill="#97774a"/>
-<text x="195" y="57" font-family="Georgia,serif" font-size="24" fill="#342b20" font-weight="bold" text-anchor="middle">Find me on LinkedIn</text>
-</svg>

@@ -6,9 +6,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - "scripts/**"
-      - ".github/workflows/stats.yml"
+  watch:
+    types: [started]
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
 
 permissions:
   contents: write
